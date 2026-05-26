@@ -1,2 +1,2 @@
 # -Exploratory-Data-Analysis-on-Bank-Marketing-Dataset-using-Python
-Performed Exploratory Data Analysis (EDA) on a bank marketing dataset to analyze customer behavior and campaign performance.  Conducted data cleaning, handled missing values and outliers, and created visualizations using Python libraries to generate meaningful business insights.
+This project performs Exploratory Data Analysis (EDA) on the Bank Marketing Dataset to analyze customer behavior and identify factors influencing term deposit subscriptions. The project includes data cleaning, preprocessing, visualization, pivot table analysis, and business insight generation using Python.
